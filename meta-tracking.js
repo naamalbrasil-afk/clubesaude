@@ -76,7 +76,6 @@
     if (analyticsInitialized && typeof gtag === "function") {
       var item = { item_id: plan, item_name: name, item_category: "Assinatura", price: value, quantity: 1 };
       gtag("event", "select_item", { item_list_name: "Planos", items: [item] });
-      gtag("event", "begin_checkout", { currency: "BRL", value: value, items: [item] });
     }
   }
 
